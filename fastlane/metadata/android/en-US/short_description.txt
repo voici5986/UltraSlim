@@ -1,0 +1,1 @@
+Offline Ultra HDR & SDR photo transcoder for HEIC, AVIF, and JXL.

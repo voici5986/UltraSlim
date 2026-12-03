@@ -1,0 +1,17 @@
+UltraSlim is an offline Android photo transcoder that converts JPEG, HEIC, AVIF, and JPEG XL (JXL) photos into smaller files while preserving Ultra HDR (ISO 21496-1) gain maps.
+
+All encoding and decoding run strictly on-device with no network permission, no analytics, and no cloud uploads.
+
+Key features:
+- Transcode between HEIC, AVIF, JXL, and JPEG with configurable quality, speed preset, resolution scaling, and "keep only smaller output".
+- Preserves existing HDR gain maps by default without silently downscaling, rebuilding, or dropping HDR to SDR. Optional HEIC/AVIF gallery compatibility modes clearly document color conversion trade-offs.
+- Reversible JPEG-to-JXL transcoding option to retain JPEG reconstruction data while respecting EXIF/location privacy settings.
+- Batch import from albums or folders (including subfolders), HDR album filtering, motion photo support, single-photo test conversion, history gallery, and original/output comparison.
+- Background conversion with progress notifications, thermal throttling cooldown, and per-item resume after interruption.
+- Originals are kept by default. Optional verified replacement requires explicit per-batch confirmation before Android moves originals to trash.
+- Adaptive Material 3 Expressive interface for phones, foldables, and tablets.
+- Companion macOS tool (UltraSlim Live) in the repository for pairing exported dynamic HEIC bundles into Apple Live Photos.
+
+Notes:
+- Requires Android 12+ (arm64-v8a).
+- Original code is licensed under GPL-3.0-only; third-party notices are readable offline inside Settings.

@@ -1,0 +1,4 @@
+- Reversible JPEG to JXL mode with optional JPEG reconstruction, preserving EXIF privacy and HDR gain maps.
+- Detail view HDR highlight preview on Android 14+ (alternate gamut on Android 16+).
+- Better motion photo size checks, read-back checks before gallery publishing, and queue output recovery.
+- Cleaner cancellation, paged history gallery with cross-page selection, and multi-ZIP import in UltraSlim Live.

@@ -2,9 +2,9 @@
 
 [![License: GPL v3](https://img.shields.io/badge/License-GPL--3.0-blue.svg)](LICENSE)
 [![GitHub Release](https://img.shields.io/github/v/release/linyusenzz/UltraSlim)](https://github.com/linyusenzz/UltraSlim/releases)
-[![Platform](https://img.shields.io/badge/Android-8.0%2B%20%C2%B7%20arm64-green)](#下载)
+[![Platform](https://img.shields.io/badge/Android-12%2B%20%C2%B7%20arm64-green)](#下载)
 
-Android 离线照片转码工具，将 JPEG、HEIC、AVIF、JXL 转为更小的图片，支持 Ultra HDR / ISO 21496-1 Gain Map、纯 SDR 图片和部分动态照片。当前 Android 构建面向 **Android 8.0+ / arm64-v8a**。Android 8/9 支持转换和分享导出；直接保存相册需要 Android 10+。
+Android 离线照片转码工具，将 JPEG、HEIC、AVIF、JXL 转为更小的图片，支持 Ultra HDR / ISO 21496-1 Gain Map、纯 SDR 图片和部分动态照片。当前 Android 构建面向 **Android 12+（API 31+）/ arm64-v8a**。
 
 *Offline Android photo transcoder: re-encode JPEG / HEIC / AVIF / JXL into smaller files while preserving Ultra HDR (ISO 21496-1) gain maps, with batch import, background conversion and a macOS companion for Apple Live Photo pairing. No server, everything on-device.*
 
@@ -16,7 +16,8 @@ Android 离线照片转码工具，将 JPEG、HEIC、AVIF、JXL 转为更小的�
 
 ## 下载
 
-从 [GitHub Releases](https://github.com/linyusenzz/UltraSlim/releases) 下载最新签名 APK（arm64-v8a），发行附件包含 `SHA256SUMS` 校验文件与开源许可快照。覆盖升级必须使用同一发行证书签名的安装包。
+- **GitHub Releases**：从 [GitHub Releases](https://github.com/linyusenzz/UltraSlim/releases) 下载最新签名 APK（`arm64-v8a`），发行附件包含 `SHA256SUMS` 校验文件与开源许可快照。覆盖升级必须使用同一发行证书签名的安装包。
+- **Obtainium 自动更新**：在 [Obtainium](https://github.com/ImranR98/Obtainium) 中添加本仓库地址 `https://github.com/linyusenzz/UltraSlim`，即可自动跟踪 GitHub Releases 更新。
 
 ## 功能
 
@@ -57,6 +58,7 @@ third_party/          内置上游源码、来源说明、依赖许可文本
 tests/                主机与 Android 共用的测试素材及来源
 scripts/              验证、仓库检查和 Android 色彩检查入口
 docs/                 开发文档、历史验证报告、设计草案
+fastlane/             F-Droid / IzzyOnDroid 商店元数据与更新日志
 gradle/               Gradle Wrapper 与依赖版本目录
 .github/             issue / PR 模板
 .gitea/               自托管 CI 配置

@@ -1,0 +1,1 @@
+离线照片转码工具，支持 Ultra HDR 增益图保留，转为更小的 HEIC / AVIF / JXL。

@@ -166,6 +166,12 @@ android {
         compose = true
     }
 
+    dependenciesInfo {
+        // Keep APK/AAB free of Google-encrypted dependency metadata for F-Droid / IzzyOnDroid.
+        includeInApk = false
+        includeInBundle = false
+    }
+
     packaging {
         // minSdk ≥ 28 起 AGP 默认把 dex 不压缩直存（供 ART mmap），26→31 后实测 Debug APK
         // 40MB→89MB。本仓库 APK 走 GitHub/Gitea 直链下载，体积优先，压回 deflate。
